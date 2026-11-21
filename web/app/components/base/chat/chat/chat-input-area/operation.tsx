@@ -71,6 +71,7 @@ const Operation = ({
             theme
               ? {
                   backgroundColor: theme.primaryColor,
+                  color: theme.primaryForegroundColor,
                 }
               : {}
           }
