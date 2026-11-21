@@ -257,7 +257,7 @@ class EmailI18nService:
         context = {
             **(template_context or {}),
             "branding_enabled": branding.enabled,
-            "application_title": branding.application_title if branding.enabled else "Dify",
+            "application_title": branding.application_title if branding.enabled else "Tacit",
         }
         locale, messages = template.resolve(language_code)
         direction = "rtl" if locale.partition("-")[0] in _RTL_LANGUAGES else "ltr"

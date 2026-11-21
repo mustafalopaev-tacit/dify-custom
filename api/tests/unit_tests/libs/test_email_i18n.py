@@ -27,7 +27,7 @@ from tasks import mail_email_code_login, mail_invite_member_task
 class MockBrandingService:
     """Mock implementation of BrandingService protocol"""
 
-    def __init__(self, enabled: bool = False, application_title: str = "Dify") -> None:
+    def __init__(self, enabled: bool = False, application_title: str = "Tacit") -> None:
         self.enabled = enabled
         self.application_title = application_title
 
@@ -170,7 +170,7 @@ _FIXED_LOGO_EMAILS = frozenset(
     }
 )
 _NO_LOGO_EMAILS = frozenset({EmailType.HUMAN_INPUT_APPROVAL_CODE})
-_DIFY_LOGO_URL = "https://assets.dify.ai/images/logo.png"
+_DIFY_LOGO_URL = "/logo/logo-email.png"
 
 
 @pytest.mark.parametrize("email_type", list(EmailType))
@@ -292,7 +292,7 @@ def test_pilot_tasks_render_localized_subject_and_html(
         )
 
     login, invite = sender.sent_emails
-    brand = "Acme & Co" if branding_enabled else "Dify"
+    brand = "Acme & Co" if branding_enabled else "Tacit"
     assert login["subject"] == login_subject.format(brand=brand)
     assert invite["subject"] == invite_subject.format(brand=brand)
     assert login_body in login["html_content"]
@@ -303,7 +303,7 @@ def test_pilot_tasks_render_localized_subject_and_html(
     for sent in (login, invite):
         assert sent["to"] == "recipient@example.com"
         assert f'<html lang="{resolved_locale}" dir="ltr">' in sent["html_content"]
-        assert ("https://assets.dify.ai/images/logo.png" in sent["html_content"]) is not branding_enabled
+        assert (_DIFY_LOGO_URL in sent["html_content"]) is not branding_enabled
         if branding_enabled:
             assert "Acme &amp; Co" in sent["html_content"]
 
@@ -328,7 +328,7 @@ def test_localized_template_falls_back_as_a_bundle_and_uses_catalog_locales(emai
     with email_app.app_context():
         content = service.render_email(EmailType.INVITE_MEMBER, "ar-TN", variables)
 
-    assert content.subject == "Join Dify Workspace Now"
+    assert content.subject == "Join Tacit Workspace Now"
     assert '<html lang="en-US" dir="ltr">' in content.html_content
     assert "Login Here" in content.html_content
 
