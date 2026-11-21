@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "Tətbiqlərimə qayıdın",
   "appNotAccessible.description": "Köməyə ehtiyacınız varsa, tətbiq administratoru ilə əlaqə saxlayın.",
-  "appNotAccessible.documentTitle": "Tətbiq əlçatan deyil · Dify",
+  "appNotAccessible.documentTitle": "Tətbiq əlçatan deyil · Tacit",
   "appNotAccessible.ipAddress": "IP ünvanınız: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "Bu tətbiq mövcud deyil və ya şəbəkənizdən əlçatan deyil.",
   "auth.signIn": "Daxil ol",

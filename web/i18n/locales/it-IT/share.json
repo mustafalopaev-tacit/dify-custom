@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "Torna a Le mie app",
   "appNotAccessible.description": "Contatta l’amministratore dell’app se hai bisogno di aiuto.",
-  "appNotAccessible.documentTitle": "App non accessibile · Dify",
+  "appNotAccessible.documentTitle": "App non accessibile · Tacit",
   "appNotAccessible.ipAddress": "Il tuo indirizzo IP: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "Questa app non esiste o non è accessibile dalla tua rete.",
   "auth.signIn": "Accedi",
@@ -43,7 +43,7 @@
   "connections.configure.title": "Connessioni",
   "connections.invalid": "Connessione non valida",
   "connections.required.inputPlaceholder": "Accedi e collega i servizi per iniziare",
-  "connections.required.signIn": "Accedi a Dify",
+  "connections.required.signIn": "Accedi a Tacit",
   "connections.required.signInDescription": "Accedi per configurare queste connessioni.",
   "connections.required.title": "Connessioni richieste",
   "connections.setup.addApiKey": "Aggiungi chiave API",

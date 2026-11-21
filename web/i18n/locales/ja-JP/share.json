@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "マイアプリに戻る",
   "appNotAccessible.description": "サポートが必要な場合は、アプリの管理者にお問い合わせください。",
-  "appNotAccessible.documentTitle": "アプリにアクセスできません · Dify",
+  "appNotAccessible.documentTitle": "アプリにアクセスできません · Tacit",
   "appNotAccessible.ipAddress": "お使いの IP アドレス： <ip>{{ip}}</ip>",
   "appNotAccessible.title": "このアプリは存在しないか、お使いのネットワークからはアクセスできません。",
   "auth.signIn": "ログイン",
@@ -43,7 +43,7 @@
   "connections.configure.title": "接続",
   "connections.invalid": "無効な接続",
   "connections.required.inputPlaceholder": "ログインしてサービスに接続すると、利用を開始できます",
-  "connections.required.signIn": "Dify にログイン",
+  "connections.required.signIn": "Tacit にログイン",
   "connections.required.signInDescription": "ログインしてこれらの接続を設定してください。",
   "connections.required.title": "必要な接続",
   "connections.setup.addApiKey": "API キーを追加",

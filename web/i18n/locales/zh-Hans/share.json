@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "返回我的应用",
   "appNotAccessible.description": "如需帮助，请联系应用管理员。",
-  "appNotAccessible.documentTitle": "应用无法访问 · Dify",
+  "appNotAccessible.documentTitle": "应用无法访问 · Tacit",
   "appNotAccessible.ipAddress": "您的 IP 地址： <ip>{{ip}}</ip>",
   "appNotAccessible.title": "此应用不存在，或无法从您的网络访问。",
   "auth.signIn": "登录",
@@ -43,7 +43,7 @@
   "connections.configure.title": "连接",
   "connections.invalid": "连接无效",
   "connections.required.inputPlaceholder": "请先登录并连接服务，开始使用",
-  "connections.required.signIn": "登录 Dify",
+  "connections.required.signIn": "登录 Tacit",
   "connections.required.signInDescription": "登录以设置这些连接。",
   "connections.required.title": "所需连接",
   "connections.setup.addApiKey": "添加 API Key",

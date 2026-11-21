@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "Terug naar Mijn apps",
   "appNotAccessible.description": "Neem contact op met de appbeheerder als u hulp nodig hebt.",
-  "appNotAccessible.documentTitle": "App niet toegankelijk · Dify",
+  "appNotAccessible.documentTitle": "App niet toegankelijk · Tacit",
   "appNotAccessible.ipAddress": "Uw IP-adres: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "Deze app bestaat niet of is niet toegankelijk vanuit uw netwerk.",
   "auth.signIn": "Inloggen",
@@ -43,7 +43,7 @@
   "connections.configure.title": "Verbindingen",
   "connections.invalid": "Ongeldige verbinding",
   "connections.required.inputPlaceholder": "Log in en verbind diensten om aan de slag te gaan",
-  "connections.required.signIn": "Inloggen bij Dify",
+  "connections.required.signIn": "Inloggen bij Tacit",
   "connections.required.signInDescription": "Log in om deze verbindingen in te stellen.",
   "connections.required.title": "Vereiste verbindingen",
   "connections.setup.addApiKey": "API-sleutel toevoegen",

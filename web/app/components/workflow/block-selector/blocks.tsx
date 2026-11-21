@@ -57,7 +57,7 @@ const Blocks = ({
         sort: 0, // Default sort order
         type: block.type,
         title: block.title,
-        author: 'Dify',
+        author: 'Tacit',
         description: block.description,
       },
       defaultValue: {},

@@ -78,7 +78,7 @@ const Chatbot = () => {
                     className="block h-4 w-auto"
                   />
                 ) : (
-                  <DifyLogo alt="Dify" size="small" />
+                  <DifyLogo alt="Tacit" size="small" />
                 )}
               </div>
             </div>

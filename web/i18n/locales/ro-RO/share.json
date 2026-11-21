@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "Înapoi la Aplicațiile mele",
   "appNotAccessible.description": "Contactați administratorul aplicației dacă aveți nevoie de ajutor.",
-  "appNotAccessible.documentTitle": "Aplicație inaccesibilă · Dify",
+  "appNotAccessible.documentTitle": "Aplicație inaccesibilă · Tacit",
   "appNotAccessible.ipAddress": "Adresa dvs. IP: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "Această aplicație nu există sau nu poate fi accesată din rețeaua dvs.",
   "auth.signIn": "Conectează-te",
@@ -43,7 +43,7 @@
   "connections.configure.title": "Conexiuni",
   "connections.invalid": "Conexiune nevalidă",
   "connections.required.inputPlaceholder": "Autentifică-te și conectează serviciile pentru a începe",
-  "connections.required.signIn": "Autentificare în Dify",
+  "connections.required.signIn": "Autentificare în Tacit",
   "connections.required.signInDescription": "Autentifică-te pentru a configura aceste conexiuni.",
   "connections.required.title": "Conexiuni necesare",
   "connections.setup.addApiKey": "Adaugă o cheie API",

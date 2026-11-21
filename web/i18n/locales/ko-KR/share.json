@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "내 앱으로 돌아가기",
   "appNotAccessible.description": "도움이 필요하면 앱 관리자에게 문의하세요.",
-  "appNotAccessible.documentTitle": "앱에 접근할 수 없음 · Dify",
+  "appNotAccessible.documentTitle": "앱에 접근할 수 없음 · Tacit",
   "appNotAccessible.ipAddress": "IP 주소: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "이 앱이 존재하지 않거나 현재 네트워크에서 접근할 수 없습니다.",
   "auth.signIn": "로그인",
@@ -43,7 +43,7 @@
   "connections.configure.title": "연결",
   "connections.invalid": "유효하지 않은 연결",
   "connections.required.inputPlaceholder": "시작하려면 로그인하고 서비스를 연결하세요",
-  "connections.required.signIn": "Dify에 로그인",
+  "connections.required.signIn": "Tacit에 로그인",
   "connections.required.signInDescription": "로그인하여 이 연결들을 설정하세요.",
   "connections.required.title": "필요한 연결",
   "connections.setup.addApiKey": "API 키 추가",

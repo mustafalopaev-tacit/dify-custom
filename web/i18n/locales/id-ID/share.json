@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "Kembali ke Aplikasi saya",
   "appNotAccessible.description": "Hubungi administrator aplikasi jika Anda memerlukan bantuan.",
-  "appNotAccessible.documentTitle": "Aplikasi tidak dapat diakses · Dify",
+  "appNotAccessible.documentTitle": "Aplikasi tidak dapat diakses · Tacit",
   "appNotAccessible.ipAddress": "Alamat IP Anda: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "Aplikasi ini tidak ada atau tidak dapat diakses dari jaringan Anda.",
   "auth.signIn": "Masuk",
@@ -43,7 +43,7 @@
   "connections.configure.title": "Koneksi",
   "connections.invalid": "Koneksi tidak valid",
   "connections.required.inputPlaceholder": "Masuk dan hubungkan layanan untuk memulai",
-  "connections.required.signIn": "Masuk ke Dify",
+  "connections.required.signIn": "Masuk ke Tacit",
   "connections.required.signInDescription": "Masuk untuk menyiapkan koneksi ini.",
   "connections.required.title": "Koneksi yang diperlukan",
   "connections.setup.addApiKey": "Tambahkan Kunci API",

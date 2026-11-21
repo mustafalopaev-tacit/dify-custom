@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "मेरे ऐप पर वापस जाएँ",
   "appNotAccessible.description": "सहायता के लिए ऐप के व्यवस्थापक से संपर्क करें।",
-  "appNotAccessible.documentTitle": "ऐप उपलब्ध नहीं है · Dify",
+  "appNotAccessible.documentTitle": "ऐप उपलब्ध नहीं है · Tacit",
   "appNotAccessible.ipAddress": "आपका IP पता: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "यह ऐप मौजूद नहीं है या आपके नेटवर्क से इसे एक्सेस नहीं किया जा सकता।",
   "auth.signIn": "साइन इन करें",
@@ -43,7 +43,7 @@
   "connections.configure.title": "कनेक्शन",
   "connections.invalid": "अमान्य कनेक्शन",
   "connections.required.inputPlaceholder": "शुरू करने के लिए साइन इन करें और सेवाएँ कनेक्ट करें",
-  "connections.required.signIn": "Dify में साइन इन करें",
+  "connections.required.signIn": "Tacit में साइन इन करें",
   "connections.required.signInDescription": "इन कनेक्शन को सेट अप करने के लिए साइन इन करें।",
   "connections.required.title": "आवश्यक कनेक्शन",
   "connections.setup.addApiKey": "API कुंजी जोड़ें",

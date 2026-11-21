@@ -113,7 +113,7 @@ const Header = ({
                     className="block h-5 w-auto"
                   />
                 ) : (
-                  <DifyLogo alt="Dify" size="small" />
+                  <DifyLogo alt="Tacit" size="small" />
                 )}
               </div>
             )}

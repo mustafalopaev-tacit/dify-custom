@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "Вернуться к моим приложениям",
   "appNotAccessible.description": "Если вам нужна помощь, обратитесь к администратору приложения.",
-  "appNotAccessible.documentTitle": "Приложение недоступно · Dify",
+  "appNotAccessible.documentTitle": "Приложение недоступно · Tacit",
   "appNotAccessible.ipAddress": "Ваш IP-адрес: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "Это приложение не существует или недоступно из вашей сети.",
   "auth.signIn": "Войти",
@@ -43,7 +43,7 @@
   "connections.configure.title": "Подключения",
   "connections.invalid": "Недействительное подключение",
   "connections.required.inputPlaceholder": "Войдите и подключите сервисы, чтобы начать",
-  "connections.required.signIn": "Войти в Dify",
+  "connections.required.signIn": "Войти в Tacit",
   "connections.required.signInDescription": "Войдите, чтобы настроить эти подключения.",
   "connections.required.title": "Необходимые подключения",
   "connections.setup.addApiKey": "Добавить ключ API",

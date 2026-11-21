@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "بازگشت به برنامه‌های من",
   "appNotAccessible.description": "اگر به کمک نیاز دارید، با مدیر برنامه تماس بگیرید.",
-  "appNotAccessible.documentTitle": "برنامه قابل دسترسی نیست · Dify",
+  "appNotAccessible.documentTitle": "برنامه قابل دسترسی نیست · Tacit",
   "appNotAccessible.ipAddress": "نشانی IP شما: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "این برنامه وجود ندارد یا از شبکه شما قابل دسترسی نیست.",
   "auth.signIn": "ورود",
@@ -43,7 +43,7 @@
   "connections.configure.title": "اتصال‌ها",
   "connections.invalid": "اتصال نامعتبر",
   "connections.required.inputPlaceholder": "برای شروع وارد شوید و سرویس‌ها را متصل کنید",
-  "connections.required.signIn": "ورود به Dify",
+  "connections.required.signIn": "ورود به Tacit",
   "connections.required.signInDescription": "برای راه‌اندازی این اتصال‌ها وارد شوید.",
   "connections.required.title": "اتصال‌های موردنیاز",
   "connections.setup.addApiKey": "افزودن کلید API",

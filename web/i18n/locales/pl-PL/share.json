@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "Powrót do Moich aplikacji",
   "appNotAccessible.description": "Jeśli potrzebujesz pomocy, skontaktuj się z administratorem aplikacji.",
-  "appNotAccessible.documentTitle": "Aplikacja niedostępna · Dify",
+  "appNotAccessible.documentTitle": "Aplikacja niedostępna · Tacit",
   "appNotAccessible.ipAddress": "Twój adres IP: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "Ta aplikacja nie istnieje lub nie jest dostępna z Twojej sieci.",
   "auth.signIn": "Zaloguj się",
@@ -43,7 +43,7 @@
   "connections.configure.title": "Połączenia",
   "connections.invalid": "Nieprawidłowe połączenie",
   "connections.required.inputPlaceholder": "Zaloguj się i połącz usługi, aby rozpocząć",
-  "connections.required.signIn": "Zaloguj się do Dify",
+  "connections.required.signIn": "Zaloguj się do Tacit",
   "connections.required.signInDescription": "Zaloguj się, aby skonfigurować te połączenia.",
   "connections.required.title": "Wymagane połączenia",
   "connections.setup.addApiKey": "Dodaj klucz API",

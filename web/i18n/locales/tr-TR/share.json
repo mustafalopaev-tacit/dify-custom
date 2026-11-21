@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "Uygulamalarıma dön",
   "appNotAccessible.description": "Yardıma ihtiyacınız varsa uygulama yöneticisiyle iletişime geçin.",
-  "appNotAccessible.documentTitle": "Uygulamaya erişilemiyor · Dify",
+  "appNotAccessible.documentTitle": "Uygulamaya erişilemiyor · Tacit",
   "appNotAccessible.ipAddress": "IP adresiniz: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "Bu uygulama mevcut değil veya ağınızdan erişilemiyor.",
   "auth.signIn": "Giriş yap",
@@ -43,7 +43,7 @@
   "connections.configure.title": "Bağlantılar",
   "connections.invalid": "Geçersiz bağlantı",
   "connections.required.inputPlaceholder": "Başlamak için oturum açın ve hizmetleri bağlayın",
-  "connections.required.signIn": "Dify’da oturum aç",
+  "connections.required.signIn": "Tacit’da oturum aç",
   "connections.required.signInDescription": "Bu bağlantıları ayarlamak için oturum açın.",
   "connections.required.title": "Gerekli bağlantılar",
   "connections.setup.addApiKey": "API Anahtarı Ekle",

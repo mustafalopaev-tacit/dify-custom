@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "ກັບໄປຫາແອັບຂອງຂ້ອຍ",
   "appNotAccessible.description": "ຖ້າທ່ານຕ້ອງການຄວາມຊ່ວຍເຫຼືອ ກະລຸນາຕິດຕໍ່ຜູ້ດູແລແອັບ.",
-  "appNotAccessible.documentTitle": "ບໍ່ສາມາດເຂົ້າເຖິງແອັບໄດ້ · Dify",
+  "appNotAccessible.documentTitle": "ບໍ່ສາມາດເຂົ້າເຖິງແອັບໄດ້ · Tacit",
   "appNotAccessible.ipAddress": "ທີ່ຢູ່ IP ຂອງທ່ານ: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "ແອັບນີ້ບໍ່ມີຢູ່ ຫຼື ບໍ່ສາມາດເຂົ້າເຖິງຈາກເຄືອຂ່າຍຂອງທ່ານໄດ້.",
   "auth.signIn": "ເຂົ້າລະບົບ",
@@ -43,7 +43,7 @@
   "connections.configure.title": "ການເຊື່ອມຕໍ່",
   "connections.invalid": "ການເຊື່ອມຕໍ່ບໍ່ຖືກຕ້ອງ",
   "connections.required.inputPlaceholder": "ເຂົ້າສູ່ລະບົບ ແລະ ເຊື່ອມຕໍ່ບໍລິການເພື່ອເລີ່ມຕົ້ນ",
-  "connections.required.signIn": "ເຂົ້າສູ່ລະບົບ Dify",
+  "connections.required.signIn": "ເຂົ້າສູ່ລະບົບ Tacit",
   "connections.required.signInDescription": "ເຂົ້າສູ່ລະບົບເພື່ອຕັ້ງຄ່າການເຊື່ອມຕໍ່ເຫຼົ່ານີ້.",
   "connections.required.title": "ການເຊື່ອມຕໍ່ທີ່ຈຳເປັນ",
   "connections.setup.addApiKey": "ເພີ່ມຄີ API",

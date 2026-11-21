@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "العودة إلى تطبيقاتي",
   "appNotAccessible.description": "تواصل مع مسؤول التطبيق إذا كنت بحاجة إلى مساعدة.",
-  "appNotAccessible.documentTitle": "التطبيق غير متاح · Dify",
+  "appNotAccessible.documentTitle": "التطبيق غير متاح · Tacit",
   "appNotAccessible.ipAddress": "عنوان IP الخاص بك: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "هذا التطبيق غير موجود أو لا يمكن الوصول إليه من شبكتك.",
   "auth.signIn": "تسجيل الدخول",
@@ -43,7 +43,7 @@
   "connections.configure.title": "الاتصالات",
   "connections.invalid": "اتصال غير صالح",
   "connections.required.inputPlaceholder": "سجّل الدخول واربط الخدمات للبدء",
-  "connections.required.signIn": "تسجيل الدخول إلى Dify",
+  "connections.required.signIn": "تسجيل الدخول إلى Tacit",
   "connections.required.signInDescription": "سجّل الدخول لإعداد هذه الاتصالات.",
   "connections.required.title": "الاتصالات المطلوبة",
   "connections.setup.addApiKey": "إضافة مفتاح API",

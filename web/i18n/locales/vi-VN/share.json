@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "Quay lại Ứng dụng của tôi",
   "appNotAccessible.description": "Hãy liên hệ với quản trị viên ứng dụng nếu bạn cần trợ giúp.",
-  "appNotAccessible.documentTitle": "Không thể truy cập ứng dụng · Dify",
+  "appNotAccessible.documentTitle": "Không thể truy cập ứng dụng · Tacit",
   "appNotAccessible.ipAddress": "Địa chỉ IP của bạn: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "Ứng dụng này không tồn tại hoặc không thể truy cập từ mạng của bạn.",
   "auth.signIn": "Đăng nhập",
@@ -43,7 +43,7 @@
   "connections.configure.title": "Kết nối",
   "connections.invalid": "Kết nối không hợp lệ",
   "connections.required.inputPlaceholder": "Đăng nhập và kết nối các dịch vụ để bắt đầu",
-  "connections.required.signIn": "Đăng nhập vào Dify",
+  "connections.required.signIn": "Đăng nhập vào Tacit",
   "connections.required.signInDescription": "Đăng nhập để thiết lập các kết nối này.",
   "connections.required.title": "Các kết nối bắt buộc",
   "connections.setup.addApiKey": "Thêm khóa API",

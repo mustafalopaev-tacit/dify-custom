@@ -39,6 +39,7 @@ import {
   stepByStepTourSkipRecoveryVisibleAtom,
   stepByStepTourStateUpdatingAtom,
 } from '@/app/components/step-by-step-tour/state'
+import { TACIT_BRANDING } from '@/config/tacit-branding'
 import { getLangGeniusVersionInfo } from '@/context/app-context-normalizers'
 import { useDocLink } from '@/context/i18n'
 import {
@@ -199,18 +200,20 @@ const HelpMenu = ({ triggerIcon, triggerClassName, triggerRef, triggerSize }: He
                   trailing={<ExternalLinkIndicator />}
                 />
               </MenuLinkItem>
-              <MenuLinkItem
-                href="https://roadmap.dify.ai"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="h-8 gap-1 px-3 py-1"
-              >
-                <MenuItemContent
-                  iconClassName="i-ri-map-2-line"
-                  label={t(($) => $['userProfile.roadmap'], { ns: 'common' })}
-                  trailing={<ExternalLinkIndicator />}
-                />
-              </MenuLinkItem>
+              {TACIT_BRANDING.showCommunityLinks && (
+                <MenuLinkItem
+                  href="https://roadmap.dify.ai"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="h-8 gap-1 px-3 py-1"
+                >
+                  <MenuItemContent
+                    iconClassName="i-ri-map-2-line"
+                    label={t(($) => $['userProfile.roadmap'], { ns: 'common' })}
+                    trailing={<ExternalLinkIndicator />}
+                  />
+                </MenuLinkItem>
+              )}
               {shouldShowLearnDifySwitch && (
                 <MenuCheckboxItem
                   checked={!learnDifyHidden}
@@ -270,23 +273,25 @@ const HelpMenu = ({ triggerIcon, triggerClassName, triggerRef, triggerSize }: He
                   />
                 </MenuLinkItem>
               )}
-              <MenuLinkItem
-                href="https://github.com/langgenius/dify"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="h-8 gap-1 px-3 py-1.5"
-              >
-                <MenuItemContent
-                  iconClassName="i-ri-github-line"
-                  label={t(($) => $['userProfile.github'], { ns: 'common' })}
-                  trailing={
-                    <Badge>
-                      <span aria-hidden className="i-ri-star-line size-3 shrink-0" />
-                      <GithubStar className="tabular-nums" />
-                    </Badge>
-                  }
-                />
-              </MenuLinkItem>
+              {TACIT_BRANDING.showCommunityLinks && (
+                <MenuLinkItem
+                  href="https://github.com/langgenius/dify"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="h-8 gap-1 px-3 py-1.5"
+                >
+                  <MenuItemContent
+                    iconClassName="i-ri-github-line"
+                    label={t(($) => $['userProfile.github'], { ns: 'common' })}
+                    trailing={
+                      <Badge>
+                        <span aria-hidden className="i-ri-star-line size-3 shrink-0" />
+                        <GithubStar className="tabular-nums" />
+                      </Badge>
+                    }
+                  />
+                </MenuLinkItem>
+              )}
               {env.NEXT_PUBLIC_SITE_ABOUT !== 'hide' && (
                 <MenuItem className="h-8 gap-1 px-3 py-1.5" onClick={() => setAboutOpen(true)}>
                   <MenuItemContent

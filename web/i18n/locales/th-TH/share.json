@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "กลับไปที่แอปของฉัน",
   "appNotAccessible.description": "หากต้องการความช่วยเหลือ โปรดติดต่อผู้ดูแลแอป",
-  "appNotAccessible.documentTitle": "ไม่สามารถเข้าถึงแอปได้ · Dify",
+  "appNotAccessible.documentTitle": "ไม่สามารถเข้าถึงแอปได้ · Tacit",
   "appNotAccessible.ipAddress": "ที่อยู่ IP ของคุณ: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "แอปนี้ไม่มีอยู่หรือไม่สามารถเข้าถึงได้จากเครือข่ายของคุณ",
   "auth.signIn": "ลงชื่อเข้าใช้",
@@ -43,7 +43,7 @@
   "connections.configure.title": "การเชื่อมต่อ",
   "connections.invalid": "การเชื่อมต่อไม่ถูกต้อง",
   "connections.required.inputPlaceholder": "ลงชื่อเข้าใช้และเชื่อมต่อบริการเพื่อเริ่มต้นใช้งาน",
-  "connections.required.signIn": "ลงชื่อเข้าใช้ Dify",
+  "connections.required.signIn": "ลงชื่อเข้าใช้ Tacit",
   "connections.required.signInDescription": "ลงชื่อเข้าใช้เพื่อตั้งค่าการเชื่อมต่อเหล่านี้",
   "connections.required.title": "การเชื่อมต่อที่จำเป็น",
   "connections.setup.addApiKey": "เพิ่มคีย์ API",

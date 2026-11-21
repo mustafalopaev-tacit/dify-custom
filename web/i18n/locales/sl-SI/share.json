@@ -1,7 +1,7 @@
 {
   "appNotAccessible.backToMyApps": "Nazaj na Moje aplikacije",
   "appNotAccessible.description": "Če potrebujete pomoč, se obrnite na skrbnika aplikacije.",
-  "appNotAccessible.documentTitle": "Aplikacija ni dostopna · Dify",
+  "appNotAccessible.documentTitle": "Aplikacija ni dostopna · Tacit",
   "appNotAccessible.ipAddress": "Vaš naslov IP: <ip>{{ip}}</ip>",
   "appNotAccessible.title": "Ta aplikacija ne obstaja ali ni dostopna iz vašega omrežja.",
   "auth.signIn": "Prijavi se",
@@ -43,7 +43,7 @@
   "connections.configure.title": "Povezave",
   "connections.invalid": "Neveljavna povezava",
   "connections.required.inputPlaceholder": "Za začetek se prijavite in povežite storitve",
-  "connections.required.signIn": "Prijava v Dify",
+  "connections.required.signIn": "Prijava v Tacit",
   "connections.required.signInDescription": "Prijavite se, da nastavite te povezave.",
   "connections.required.title": "Zahtevane povezave",
   "connections.setup.addApiKey": "Dodaj ključ API",
