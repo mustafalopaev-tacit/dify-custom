@@ -124,7 +124,7 @@ const CSVUploader = ({ file, updateFile }: Props) => {
       toast.error(t(($) => $['stepOne.uploader.validation.typeError'], { ns: 'datasetCreation' }))
   }
   const theme = useResolvedTheme()
-  const chartColor = useMemo(() => (theme === 'dark' ? '#5289ff' : '#296dff'), [theme])
+  const chartColor = useMemo(() => (theme === 'dark' ? '#93e8c9' : '#1f9a78'), [theme])
   return (
     <div className="mt-6">
       <FileDrop

@@ -35,7 +35,7 @@ const AgentLogDetail = ({
           type="button"
           className={cn(
             'me-6 border-x-0 border-t-0 border-b-2 border-transparent bg-transparent px-0 py-3 text-start text-[13px] leading-4.5 font-semibold text-text-tertiary focus-visible:outline-1 focus-visible:outline-offset-0 focus-visible:outline-components-input-border-active focus-visible:outline-solid',
-            currentTab === 'DETAIL' && 'border-[rgb(21,94,239)]! text-text-secondary',
+            currentTab === 'DETAIL' && 'border-state-accent-solid! text-text-secondary',
           )}
           data-active={currentTab === 'DETAIL'}
           onClick={() => setCurrentTab('DETAIL')}
@@ -46,7 +46,7 @@ const AgentLogDetail = ({
           type="button"
           className={cn(
             'me-6 border-x-0 border-t-0 border-b-2 border-transparent bg-transparent px-0 py-3 text-start text-[13px] leading-4.5 font-semibold text-text-tertiary focus-visible:outline-1 focus-visible:outline-offset-0 focus-visible:outline-components-input-border-active focus-visible:outline-solid',
-            currentTab === 'TRACING' && 'border-[rgb(21,94,239)]! text-text-secondary',
+            currentTab === 'TRACING' && 'border-state-accent-solid! text-text-secondary',
           )}
           data-active={currentTab === 'TRACING'}
           onClick={() => setCurrentTab('TRACING')}

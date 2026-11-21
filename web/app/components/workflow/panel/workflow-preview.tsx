@@ -192,7 +192,7 @@ const WorkflowPreview = ({ renderFailureActions }: WorkflowPreviewProps) => {
               aria-pressed={currentTab === 'INPUT'}
               className={cn(
                 'me-6 border-b-2 border-transparent py-3 text-[13px] leading-4.5 font-semibold text-text-tertiary focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-state-accent-solid focus-visible:outline-solid',
-                currentTab === 'INPUT' && 'border-[rgb(21,94,239)]! text-text-secondary',
+                currentTab === 'INPUT' && 'border-state-accent-solid! text-text-secondary',
               )}
               onClick={() => switchTab('INPUT')}
             >
@@ -205,7 +205,7 @@ const WorkflowPreview = ({ renderFailureActions }: WorkflowPreviewProps) => {
             disabled={!workflowRunningData}
             className={cn(
               'me-6 border-b-2 border-transparent py-3 text-[13px] leading-4.5 font-semibold text-text-tertiary focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-state-accent-solid focus-visible:outline-solid',
-              currentTab === 'RESULT' && 'border-[rgb(21,94,239)]! text-text-secondary',
+              currentTab === 'RESULT' && 'border-state-accent-solid! text-text-secondary',
               !workflowRunningData && 'cursor-not-allowed! opacity-30',
             )}
             onClick={() => switchTab('RESULT')}
@@ -218,7 +218,7 @@ const WorkflowPreview = ({ renderFailureActions }: WorkflowPreviewProps) => {
             disabled={!workflowRunningData}
             className={cn(
               'me-6 border-b-2 border-transparent py-3 text-[13px] leading-4.5 font-semibold text-text-tertiary focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-state-accent-solid focus-visible:outline-solid',
-              currentTab === 'DETAIL' && 'border-[rgb(21,94,239)]! text-text-secondary',
+              currentTab === 'DETAIL' && 'border-state-accent-solid! text-text-secondary',
               !workflowRunningData && 'cursor-not-allowed! opacity-30',
             )}
             onClick={() => switchTab('DETAIL')}
@@ -231,7 +231,7 @@ const WorkflowPreview = ({ renderFailureActions }: WorkflowPreviewProps) => {
             disabled={!workflowRunningData}
             className={cn(
               'me-6 border-b-2 border-transparent py-3 text-[13px] leading-4.5 font-semibold text-text-tertiary focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-state-accent-solid focus-visible:outline-solid',
-              currentTab === 'TRACING' && 'border-[rgb(21,94,239)]! text-text-secondary',
+              currentTab === 'TRACING' && 'border-state-accent-solid! text-text-secondary',
               !workflowRunningData && 'cursor-not-allowed! opacity-30',
             )}
             onClick={() => switchTab('TRACING')}
