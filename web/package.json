@@ -49,6 +49,7 @@
     "@daypicker/react": "catalog:",
     "@dify/openapi-content-mapper": "workspace:*",
     "@floating-ui/react": "catalog:",
+    "@fontsource-variable/geist": "catalog:",
     "@formatjs/intl-localematcher": "catalog:",
     "@langgenius/dify-ui": "workspace:*",
     "@lexical/code-core": "catalog:",

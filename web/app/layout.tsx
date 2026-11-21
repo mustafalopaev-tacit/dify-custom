@@ -28,6 +28,7 @@ import { AppToaster } from './notifications/app-toaster'
 import { TanStackQueryProvider } from './query-provider'
 import { QueryStateProvider } from './query-state-provider'
 import '@/service/console/server'
+import '@fontsource-variable/geist'
 import './styles/globals.css'
 import './styles/markdown.css'
 
