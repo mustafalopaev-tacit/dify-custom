@@ -34,7 +34,7 @@ All of Dify runs on the one server except file storage (S3) and the LLMs (Bedroc
 | File storage | S3, a new bucket in eu-west-2 | `STORAGE_TYPE=s3`, `S3_USE_AWS_MANAGED_IAM=true` (uses the instance role) |
 | LLMs | Amazon Bedrock, EU cross-region inference profiles (`eu.anthropic.…`) | Already enabled on the account; keeps data in the EU. Confirm the exact model IDs in the Bedrock console (they include a version suffix) |
 | Access | IAM instance role | See "Secure it" for the exact permissions |
-| HTTPS | nginx + Let's Encrypt (the compose file's `certbot` profile) | Cheapest for a pilot. Needs a domain and a DNS record pointing to the Elastic IP; no Route 53 zones exist yet |
+| HTTPS | nginx + Let's Encrypt (the compose file's `certbot` profile) | Served at `https://studio.tacitwin.ai`: an `A` record in Cloudflare (DNS only, not proxied) points to the Elastic IP. See "Domain" in `deploy/tacit-aws/README.md` |
 | Email | Amazon SES (`MAIL_TYPE`) | Needed for invitations and password resets |
 | Backups | Daily EBS snapshots (Data Lifecycle Manager) + daily `pg_dump` to S3 | Snapshots of a running database are only crash-consistent, so the `pg_dump` is the reliable Postgres restore |
 

@@ -22,7 +22,7 @@ env:
   ECR_REGISTRY: 107052598516.dkr.ecr.eu-west-2.amazonaws.com
   RELEASE_BUCKET: tacit-dify-files-107052598516-eu-west-2
   INSTANCE_ID: i-09964dbc2f83b3c40
-  DIFY_URL: https://35-176-83-203.sslip.io
+  DIFY_URL: https://studio.tacitwin.ai
 
 jobs:
   check-web:

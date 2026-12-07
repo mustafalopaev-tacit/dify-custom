@@ -16,6 +16,31 @@ checks, builds `tacit-dify-web` and `tacit-dify-api` tagged with the commit SHA,
 `docker/` and this folder to `s3://<bucket>/deploy/<sha>/release.tgz`, then runs the
 `tacit-dify-deploy` SSM document on the host.
 
+## Domain
+
+Dify is served at **https://studio.tacitwin.ai**.
+
+| Where                               | Setting                                                                                   |
+| ----------------------------------- | ----------------------------------------------------------------------------------------- |
+| Cloudflare DNS (zone `tacitwin.ai`) | `A` record `studio` → the Elastic IP `35.176.83.203`, proxy status **DNS only**, TTL Auto |
+| Host, `/opt/dify/host.env`          | `TACIT_HOST=studio.tacitwin.ai` (deploy, health check and certificate all read it)        |
+| Pipeline                            | `DIFY_URL` in `.github/workflows/tacit-deploy.yml`                                        |
+
+Keep the record DNS only:
+
+- Let's Encrypt validates over plain HTTP on port 80 (webroot), and renewal does the same every week.
+- Cloudflare's proxy would end chat and workflow responses that run longer than 100 seconds.
+- `tacitwin.ai`'s CAA records already allow `letsencrypt.org`.
+
+To change the domain:
+
+1. Add the new record in Cloudflare.
+2. Set `TACIT_HOST` in `/opt/dify/host.env` through Session Manager.
+3. Redeploy. `deploy.sh` requests a certificate for any hostname that has none yet.
+4. Update `DIFY_URL` in the workflow.
+
+The user data and the stack output still name the original `35-176-83-203.sslip.io` host. Editing the instance's user data in `cloudformation.yaml` would stop and start the instance, so the hostname is changed on the host only.
+
 ## Everyday tasks
 
 Open a shell on the host (no SSH; needs the Session Manager plugin):
