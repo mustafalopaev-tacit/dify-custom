@@ -384,7 +384,7 @@
   "workspace.create.backToMyApps": "Torna a Le mie app",
   "workspace.create.continue": "Crea spazio di lavoro e continua",
   "workspace.create.copyright": "© {{year}} LangGenius, Inc. Tutti i diritti riservati.",
-  "workspace.create.description": "Crea le tue app in Dify Studio. Crea uno spazio di lavoro per iniziare.",
+  "workspace.create.description": "Crea le tue app in Tacit Studio. Crea uno spazio di lavoro per iniziare.",
   "workspace.create.name": "Nome dello spazio di lavoro",
   "workspace.create.namePlaceholder": "Ad esempio: Il mio spazio di lavoro",
   "workspace.create.nameRequired": "Inserisci un nome per lo spazio di lavoro.",

@@ -1,6 +1,7 @@
 /**
  * Tacit re-brand: replace the product name "Dify" with "Tacit" in the values of
- * every locale under i18n/locales. Keys are never touched.
+ * every locale under i18n/locales, and in the email copy under
+ * api/locales/email. Keys are never touched.
  *
  *   node ./scripts/tacit-rebrand-i18n.ts          # rewrite locale files
  *   node ./scripts/tacit-rebrand-i18n.ts --check  # fail if a value still needs it
@@ -12,7 +13,10 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-const localesDir = resolve(dirname(fileURLToPath(import.meta.url)), '../i18n/locales')
+const here = dirname(fileURLToPath(import.meta.url))
+const localesDir = resolve(here, '../i18n/locales')
+/** Email subjects and bodies, one catalog per locale. `support@dify.ai` is lower-case and stays. */
+const emailLocalesDir = resolve(here, '../../api/locales/email')
 
 /** Whole namespaces about Dify Cloud billing and the Dify education programme. */
 const KEEP_FILES = new Set(['billing.json', 'education.json'])
@@ -40,10 +44,33 @@ const KEEP = new Set([
 const LINE = /^(\s*"((?:[^"\\]|\\.)*)":\s*")((?:[^"\\]|\\.)*)("\s*(?:,\s*)?)$/
 // "Dify" or the German genitive "Difys", not inside identifiers like X-Dify-SSO or Difyctl.
 const NAME = /(?<![\w-])Dify(s?)(?![\w-])/g
+// Emails call the service "Dify.AI".
+const EMAIL_NAME = /(?<![\w-])Dify\.AI(?![\w-])/g
 
 const check = process.argv.includes('--check')
 let changed = 0
 const pending: string[] = []
+
+function rebrandFile(path: string, label: string, file: string, email = false) {
+  const src = readFileSync(path, 'utf8')
+  let fileChanged = false
+  const out = src
+    .split('\n')
+    .map((line) => {
+      const m = LINE.exec(line)
+      if (!m) return line
+      const [, head, key, value, tail] = m
+      if (KEEP.has(`${file}:${key}`)) return line
+      const next = (email ? value!.replace(EMAIL_NAME, 'Tacit') : value!).replace(NAME, 'Tacit$1')
+      if (next === value) return line
+      fileChanged = true
+      changed++
+      pending.push(`${label}: ${key}`)
+      return `${head}${next}${tail}`
+    })
+    .join('\n')
+  if (fileChanged && !check) writeFileSync(path, out)
+}
 
 for (const locale of readdirSync(localesDir)) {
   const dir = join(localesDir, locale)
@@ -55,26 +82,12 @@ for (const locale of readdirSync(localesDir)) {
   }
   for (const file of files) {
     if (KEEP_FILES.has(file)) continue
-    const path = join(dir, file)
-    const src = readFileSync(path, 'utf8')
-    let fileChanged = false
-    const out = src
-      .split('\n')
-      .map((line) => {
-        const m = LINE.exec(line)
-        if (!m) return line
-        const [, head, key, value, tail] = m
-        if (KEEP.has(`${file}:${key}`) || !NAME.test(value!)) return line
-        NAME.lastIndex = 0
-        fileChanged = true
-        changed++
-        pending.push(`${locale}/${file}: ${key}`)
-        return `${head}${value!.replace(NAME, 'Tacit$1')}${tail}`
-      })
-      .join('\n')
-    if (fileChanged && !check) writeFileSync(path, out)
+    rebrandFile(join(dir, file), `${locale}/${file}`, file)
   }
 }
+
+for (const file of readdirSync(emailLocalesDir).filter((f) => f.endsWith('.json')))
+  rebrandFile(join(emailLocalesDir, file), `api/locales/email/${file}`, `email/${file}`, true)
 
 if (check) {
   if (pending.length) {

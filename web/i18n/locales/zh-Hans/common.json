@@ -384,7 +384,7 @@
   "workspace.create.backToMyApps": "返回我的应用",
   "workspace.create.continue": "创建工作空间并继续",
   "workspace.create.copyright": "© {{year}} LangGenius, Inc. 保留所有权利。",
-  "workspace.create.description": "在 Dify Studio 中构建你的应用。创建工作空间以开始使用。",
+  "workspace.create.description": "在 Tacit Studio 中构建你的应用。创建工作空间以开始使用。",
   "workspace.create.name": "工作空间名称",
   "workspace.create.namePlaceholder": "例如：我的工作空间",
   "workspace.create.nameRequired": "请输入工作空间名称。",

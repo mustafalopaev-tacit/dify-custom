@@ -6,11 +6,11 @@
 #
 # Set these in docker/.env (see BRANDING.md, "Build and publish the images"):
 #   TACIT_ECR_REGISTRY=<aws-account-id>.dkr.ecr.eu-west-2.amazonaws.com
-#   TACIT_IMAGE_TAG=1.20.0-tacit.1
+#   TACIT_IMAGE_TAG=1.21.0-tacit.1
 #
 # Every service below otherwise keeps its upstream definition.
-x-tacit-api-image: &tacit-api-image ${TACIT_ECR_REGISTRY:?set TACIT_ECR_REGISTRY in docker/.env}/tacit-dify-api:${TACIT_IMAGE_TAG:-1.20.0-tacit.1}
-x-tacit-web-image: &tacit-web-image ${TACIT_ECR_REGISTRY:?set TACIT_ECR_REGISTRY in docker/.env}/tacit-dify-web:${TACIT_IMAGE_TAG:-1.20.0-tacit.1}
+x-tacit-api-image: &tacit-api-image ${TACIT_ECR_REGISTRY:?set TACIT_ECR_REGISTRY in docker/.env}/tacit-dify-api:${TACIT_IMAGE_TAG:-1.21.0-tacit.1}
+x-tacit-web-image: &tacit-web-image ${TACIT_ECR_REGISTRY:?set TACIT_ECR_REGISTRY in docker/.env}/tacit-dify-web:${TACIT_IMAGE_TAG:-1.21.0-tacit.1}
 
 services:
   api:
@@ -20,6 +20,8 @@ services:
   worker:
     image: *tacit-api-image
   worker_beat:
+    image: *tacit-api-image
+  worker_external_agents:
     image: *tacit-api-image
   worker_knowledge_fs_upgrade:
     image: *tacit-api-image

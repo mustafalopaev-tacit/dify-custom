@@ -384,7 +384,7 @@
   "workspace.create.backToMyApps": "Kembali ke Aplikasi saya",
   "workspace.create.continue": "Buat ruang kerja dan lanjutkan",
   "workspace.create.copyright": "© {{year}} LangGenius, Inc. Hak cipta dilindungi undang-undang.",
-  "workspace.create.description": "Bangun aplikasi Anda di Dify Studio. Buat ruang kerja untuk memulai.",
+  "workspace.create.description": "Bangun aplikasi Anda di Tacit Studio. Buat ruang kerja untuk memulai.",
   "workspace.create.name": "Nama ruang kerja",
   "workspace.create.namePlaceholder": "mis. Ruang kerja saya",
   "workspace.create.nameRequired": "Masukkan nama ruang kerja.",

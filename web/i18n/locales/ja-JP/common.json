@@ -384,7 +384,7 @@
   "workspace.create.backToMyApps": "マイアプリに戻る",
   "workspace.create.continue": "ワークスペースを作成して続行",
   "workspace.create.copyright": "© {{year}} LangGenius, Inc. 無断転載を禁じます。",
-  "workspace.create.description": "Dify Studio でアプリを構築しましょう。まずワークスペースを作成してください。",
+  "workspace.create.description": "Tacit Studio でアプリを構築しましょう。まずワークスペースを作成してください。",
   "workspace.create.name": "ワークスペース名",
   "workspace.create.namePlaceholder": "例：マイワークスペース",
   "workspace.create.nameRequired": "ワークスペース名を入力してください。",

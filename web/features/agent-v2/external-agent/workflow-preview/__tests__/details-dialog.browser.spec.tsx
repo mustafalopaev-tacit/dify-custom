@@ -205,12 +205,12 @@ it('replaces an external agent with a Dify agent and removes its failure branch'
   await expect.element(canvas.getByRole('button', { name: 'Failure connection' })).toBeVisible()
   await panel.getByRole('button', { name: 'Change', exact: true }).click()
   const picker = page.getByRole('dialog', { name: 'Select an agent', exact: true })
-  await expect.element(picker.getByRole('tab', { name: 'Dify', exact: true })).toBeVisible()
+  await expect.element(picker.getByRole('tab', { name: 'Tacit', exact: true })).toBeVisible()
   await expect.element(picker.getByRole('tab', { name: 'External', exact: true })).toBeVisible()
   await expect
     .element(picker.getByRole('button', { name: 'Start from Scratch', exact: true }))
     .toBeVisible()
-  await picker.getByRole('tab', { name: 'Dify', exact: true }).click()
+  await picker.getByRole('tab', { name: 'Tacit', exact: true }).click()
   await picker.getByRole('button', { name: /Research Agent/ }).click()
   await expect
     .element(
@@ -283,7 +283,7 @@ it('switches a Dify node to an external agent with error handling set to None', 
   await expect.element(difyPanel.getByRole('button', { name: 'None', exact: true })).toBeVisible()
   await difyPanel.getByRole('button', { name: 'Change', exact: true }).click()
   const difyPicker = page.getByRole('dialog', { name: 'Select an agent', exact: true })
-  await expect.element(difyPicker.getByRole('tab', { name: 'Dify', exact: true })).toBeVisible()
+  await expect.element(difyPicker.getByRole('tab', { name: 'Tacit', exact: true })).toBeVisible()
   await expect.element(difyPicker.getByRole('tab', { name: 'External', exact: true })).toBeVisible()
   await difyPicker.getByRole('tab', { name: 'External', exact: true }).click()
   await difyPicker.getByRole('button', { name: /Document Review Agent/ }).click()

@@ -384,7 +384,7 @@
   "workspace.create.backToMyApps": "Nazaj na Moje aplikacije",
   "workspace.create.continue": "Ustvari delovni prostor in nadaljuj",
   "workspace.create.copyright": "© {{year}} LangGenius, Inc. Vse pravice pridržane.",
-  "workspace.create.description": "Ustvarjaj aplikacije v Dify Studio. Za začetek ustvari delovni prostor.",
+  "workspace.create.description": "Ustvarjaj aplikacije v Tacit Studio. Za začetek ustvari delovni prostor.",
   "workspace.create.name": "Ime delovnega prostora",
   "workspace.create.namePlaceholder": "npr. Moj delovni prostor",
   "workspace.create.nameRequired": "Vnesi ime delovnega prostora.",

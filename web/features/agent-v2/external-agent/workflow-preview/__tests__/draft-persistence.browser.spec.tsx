@@ -143,7 +143,7 @@ it.each([
     .element(scope)
     .toHaveAccessibleDescription('Previously used Archived Review Agent · This workflow')
 
-  await picker.getByRole('tab', { name: 'Dify', exact: true }).click()
+  await picker.getByRole('tab', { name: 'Tacit', exact: true }).click()
   await expect.element(scope).not.toBeInTheDocument()
   await picker.getByRole('tab', { name: 'External', exact: true }).click()
   await expect.element(scope).toBeChecked()

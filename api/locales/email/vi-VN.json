@@ -1,14 +1,14 @@
 {
   "email_code_login": {
     "subject": "Mã đăng nhập {application_title}",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "title": "Mã đăng nhập của bạn vào {application_title}",
     "description": "Hãy sao chép và dán mã này. Mã chỉ có hiệu lực trong 5 phút tới.",
     "tips": "Nếu bạn không yêu cầu đăng nhập, bạn có thể bỏ qua email này."
   },
   "invite_member": {
     "subject": "Tham gia không gian làm việc trên {application_title}",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "greeting": "Xin chào {to},",
     "invitation": "{inviter_name} mời bạn tham gia không gian làm việc trên {application_title}, nền tảng chuyên phát triển ứng dụng sử dụng mô hình ngôn ngữ lớn (LLM). Trên {application_title}, bạn có thể khám phá, xây dựng và vận hành các ứng dụng AI cùng nhóm.",
     "instructions": "Nhấn nút bên dưới để đăng nhập vào {application_title} và tham gia không gian làm việc.",
@@ -19,14 +19,14 @@
   },
   "reset_password": {
     "subject": "Đặt mật khẩu {application_title} của bạn",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "title": "Đặt mật khẩu cho {application_title}",
     "description": "Hãy sao chép và dán mã này. Mã chỉ có hiệu lực trong 5 phút tới.",
     "tips": "Nếu bạn không gửi yêu cầu, bạn có thể bỏ qua email này."
   },
   "reset_password_when_account_not_exist": {
     "subject": "Đặt lại mật khẩu {application_title} của bạn",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "title": "Bạn đã yêu cầu đặt lại mật khẩu bằng email chưa đăng ký",
     "greeting": "Xin chào,",
     "description": "Chúng tôi nhận được yêu cầu đặt lại mật khẩu, nhưng địa chỉ email này không liên kết với tài khoản nào.",
@@ -37,7 +37,7 @@
   },
   "reset_password_when_account_not_exist_no_register": {
     "subject": "Đặt lại mật khẩu {application_title} của bạn",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "title": "Bạn đã yêu cầu đặt lại mật khẩu bằng email chưa đăng ký",
     "greeting": "Xin chào,",
     "description": "Chúng tôi nhận được yêu cầu đặt lại mật khẩu, nhưng địa chỉ email này không liên kết với tài khoản nào.",
@@ -46,7 +46,7 @@
   },
   "email_register": {
     "subject": "Đăng ký tài khoản {application_title}",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "title": "Mã đăng ký {application_title}",
     "description": "Mã đăng ký tài khoản {application_title}",
     "branded_description": "Mã đăng ký của bạn",
@@ -56,7 +56,7 @@
   },
   "email_register_when_account_exist": {
     "subject": "Đăng ký tài khoản {application_title}",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "title": "Địa chỉ email này đã được đăng ký",
     "greeting": "Xin chào {account_name},",
     "description": "Chúng tôi nhận được yêu cầu đăng ký, nhưng địa chỉ email này đã liên kết với một tài khoản. Vui lòng đăng nhập tại đây:",
@@ -69,7 +69,7 @@
   },
   "change_email_old": {
     "subject": "Xác minh địa chỉ email hiện tại của bạn",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "title": "Xác minh yêu cầu đổi địa chỉ email",
     "details": "Chúng tôi nhận được yêu cầu đổi địa chỉ email liên kết với tài khoản {application_title} của bạn.\nĐể xác nhận, vui lòng sử dụng mã xác minh bên dưới.",
     "branded_details": "Chúng tôi nhận được yêu cầu đổi địa chỉ email liên kết với tài khoản của bạn.\nĐể xác nhận, vui lòng sử dụng mã xác minh bên dưới.",
@@ -78,7 +78,7 @@
   },
   "change_email_new": {
     "subject": "Xác nhận địa chỉ email mới của bạn",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "title": "Xác nhận địa chỉ email mới",
     "details": "Bạn đang đổi địa chỉ email liên kết với tài khoản {application_title}.\nĐể xác nhận, vui lòng sử dụng mã xác minh bên dưới.",
     "branded_details": "Bạn đang đổi địa chỉ email liên kết với tài khoản của mình.\nĐể xác nhận, vui lòng sử dụng mã xác minh bên dưới.",
@@ -87,7 +87,7 @@
   },
   "change_email_completed": {
     "subject": "Địa chỉ email đăng nhập của bạn đã thay đổi",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "title": "Địa chỉ email đăng nhập của bạn đã thay đổi",
     "description": "Giờ đây bạn có thể đăng nhập vào {application_title} bằng địa chỉ email mới sau đây:",
     "support_prefix": "Nếu bạn không thực hiện thay đổi này, hãy gửi email đến ",
@@ -97,7 +97,7 @@
   "owner_transfer_confirm": {
     "subject": "Xác minh yêu cầu chuyển quyền sở hữu không gian làm việc",
     "title": "Xác minh yêu cầu chuyển quyền sở hữu không gian làm việc",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "request": "Chúng tôi nhận được yêu cầu chuyển quyền sở hữu không gian làm việc “{WorkspaceName}” của bạn.",
     "instructions": "Để xác nhận, vui lòng sử dụng mã xác minh bên dưới.",
     "expiration": "Mã này chỉ có hiệu lực trong 5 phút tới:",
@@ -108,7 +108,7 @@
   },
   "owner_transfer_old_notify": {
     "subject": "Quyền sở hữu không gian làm việc đã được chuyển",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "ownership": "Bạn đã chuyển thành công quyền sở hữu không gian làm việc “{WorkspaceName}” cho {NewOwnerEmail}.",
     "permissions": "Bạn không còn quyền của chủ sở hữu đối với không gian làm việc này.",
     "support": "Nếu bạn không thực hiện việc chuyển quyền hoặc có lo ngại về thay đổi này, hãy liên hệ ngay với support@dify.ai.",
@@ -116,24 +116,24 @@
   },
   "owner_transfer_new_notify": {
     "subject": "Bạn hiện là chủ sở hữu của {WorkspaceName}",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "ownership": "Bạn đã được chỉ định làm chủ sở hữu mới của không gian làm việc “{WorkspaceName}”.",
     "permissions": "Với vai trò chủ sở hữu mới, bạn có toàn quyền quản trị không gian làm việc này.",
     "support": "Nếu có câu hỏi, vui lòng liên hệ support@dify.ai.",
     "branded_support": "Nếu có câu hỏi, vui lòng liên hệ bộ phận hỗ trợ."
   },
   "account_deletion_success": {
-    "subject": "Tài khoản Dify.AI của bạn đã được xóa",
-    "logo_alt": "Biểu trưng Dify",
-    "confirmation": "Chúng tôi xác nhận đã xóa tài khoản Dify.AI theo yêu cầu của bạn. Bạn không còn truy cập được tài khoản và không thể sử dụng thông tin đăng nhập cũ. Nếu muốn sử dụng lại dịch vụ Dify.AI, bạn cần đợi 30 ngày rồi tạo một tài khoản mới. Cảm ơn bạn đã đồng hành cùng Dify.AI. Chúng tôi rất tiếc khi phải chia tay bạn. Nếu có câu hỏi về quy trình xóa tài khoản, xin vui lòng liên hệ với nhóm hỗ trợ.",
-    "thanks": "Cảm ơn bạn đã là thành viên của cộng đồng Dify.AI.",
+    "subject": "Tài khoản Tacit của bạn đã được xóa",
+    "logo_alt": "Biểu trưng Tacit",
+    "confirmation": "Chúng tôi xác nhận đã xóa tài khoản Tacit theo yêu cầu của bạn. Bạn không còn truy cập được tài khoản và không thể sử dụng thông tin đăng nhập cũ. Nếu muốn sử dụng lại dịch vụ Tacit, bạn cần đợi 30 ngày rồi tạo một tài khoản mới. Cảm ơn bạn đã đồng hành cùng Tacit. Chúng tôi rất tiếc khi phải chia tay bạn. Nếu có câu hỏi về quy trình xóa tài khoản, xin vui lòng liên hệ với nhóm hỗ trợ.",
+    "thanks": "Cảm ơn bạn đã là thành viên của cộng đồng Tacit.",
     "signoff": "Trân trọng,",
-    "team": "Nhóm Dify.AI"
+    "team": "Nhóm Tacit"
   },
   "account_deletion_verification": {
-    "subject": "Xác minh yêu cầu xóa tài khoản Dify.AI",
-    "logo_alt": "Biểu trưng Dify",
-    "instructions": "Chúng tôi nhận được yêu cầu xóa tài khoản Dify của bạn. Để bảo vệ tài khoản và xác nhận thao tác này, hãy dùng mã xác minh bên dưới:",
+    "subject": "Xác minh yêu cầu xóa tài khoản Tacit",
+    "logo_alt": "Biểu trưng Tacit",
+    "instructions": "Chúng tôi nhận được yêu cầu xóa tài khoản Tacit của bạn. Để bảo vệ tài khoản và xác nhận thao tác này, hãy dùng mã xác minh bên dưới:",
     "steps_title": "Để hoàn tất việc xóa tài khoản:",
     "step_return": "Quay lại trang xóa tài khoản trên trang web của chúng tôi",
     "step_enter": "Nhập mã xác minh ở trên",
@@ -145,35 +145,35 @@
   },
   "workflow_comment_mention": {
     "subject": "Bạn được nhắc đến trong một bình luận về quy trình làm việc",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "greeting": "Xin chào {mentioned_name},",
     "mention": "{commenter_name} đã nhắc đến bạn trong {app_name}.",
     "reply": "[link]Mở {application_title}[/link] để trả lời bình luận."
   },
   "log_export_ready": {
     "subject": "Đã xuất nhật ký",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "ready": "Tệp CSV chứa nhật ký đã sẵn sàng để tải xuống.",
     "app_ready": "Tệp CSV chứa nhật ký của ứng dụng “{app_name}” đã sẵn sàng để tải xuống.",
     "button": "Tải xuống CSV",
     "expiration": "Có thể tải xuống đến {expires_at}."
   },
   "document_clean_notify": {
-    "subject": "Thông báo tự động vô hiệu hóa tài liệu trong cơ sở tri thức Dify",
-    "logo_alt": "Biểu trưng Dify",
+    "subject": "Thông báo tự động vô hiệu hóa tài liệu trong cơ sở tri thức Tacit",
+    "logo_alt": "Biểu trưng Tacit",
     "document_title": "Thông báo tài liệu bị vô hiệu hóa",
     "heading": "Một số tài liệu trong cơ sở tri thức của bạn đã bị vô hiệu hóa",
     "greeting": "Xin chào {userName},",
     "reason": "Chúng tôi xin lỗi vì sự bất tiện này. Để duy trì hiệu năng, hệ thống đã vô hiệu hóa các tài liệu trong cơ sở tri thức của bạn chưa được cập nhật hoặc truy cập trong 30 ngày qua:",
     "knowledge_detail": "Cơ sở tri thức {{dataset_name}}: {{document_count}} tài liệu",
     "reenable_hint": "Bạn có thể bật lại các tài liệu này bất cứ lúc nào.",
-    "button": "Bật lại trong Dify",
+    "button": "Bật lại trong Tacit",
     "signoff": "Trân trọng,",
-    "team": "Nhóm Dify"
+    "team": "Nhóm Tacit"
   },
   "queue_monitor_alert": {
     "subject": "Cảnh báo: Số tác vụ chờ trong hàng đợi tập dữ liệu đã vượt giới hạn",
-    "logo_alt": "Biểu trưng Dify",
+    "logo_alt": "Biểu trưng Tacit",
     "title": "Cảnh báo giám sát hàng đợi",
     "summary": "Hệ thống phát hiện trạng thái hàng đợi bất thường cần bạn kiểm tra:",
     "alert_title": "Cảnh báo tác vụ trong hàng đợi",

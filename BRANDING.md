@@ -1,11 +1,11 @@
 # Tacit branding of this Dify fork
 
-This fork rebrands Dify **1.20.0** as Tacit: colours, typography, logos, favicon and product name, in light and dark themes, in the console, the published web apps, the embedded chat and the emails. Dify's behaviour is unchanged. LangGenius's commercial licence covers replacing Dify's logo, name and copyright notices.
+This fork rebrands Dify **1.21.0** as Tacit: colours, typography, logos, favicon and product name, in light and dark themes, in the console, the published web apps, the embedded chat and the emails. Dify's behaviour is unchanged. LangGenius's commercial licence covers replacing Dify's logo, name and copyright notices.
 
 The fork is merged with each upstream release (every 1–2 weeks), so the changes are kept small. Most of the work is in new files, and the edits to upstream files are one-line hooks wherever possible.
 
-- Branch: `tacit-branding`, cut from the upstream tag `1.20.0`
-- Image tag: `1.20.0-tacit.1` (`<dify version>-tacit.<n>`)
+- Branch: `main`, the Tacit commits sit on top of upstream `main` (last synced at `2d648d5ac6`, 2026-12-11, Dify 1.21.0)
+- Image tag: the deploy workflow tags images with the commit SHA; manual builds use `<dify version>-tacit.<n>`
 - Brand source of truth: `tacit/core/web-ui/src/styles/globals.css` (tokens), `decisions/2026-11-17-light-theme-brand-contrast.md` (contrast rules), `core/web-ui/public/icons/*` (logos)
 
 ## How the theme works
@@ -45,6 +45,7 @@ The generator never touches families that carry meaning: `util-colors-*` (node t
 | `web/public/embed.js`, `embed.min.js` | Default chat bubble colour `#155EEF` → `#007957` (white icon, 5.4:1) |
 | `web/app/components/base/chat/embedded-chatbot/theme/theme.ts` (+ spec) | Default chat colour → mint; header gradient → deep mint |
 | `packages/dify-ui/src/spinner/index.tsx` | Hard-coded blue → `text-text-accent` |
+| `web/app/components/base/zendesk/theme.ts` | Support widget colours → mint fills with dark ink labels (added when merging into `main`) |
 | Hard-coded blues → tokens or mint | `workflow/style.css`, `workflow/custom-connection-line.tsx`, `workflow/panel/workflow-preview.tsx`, `base/agent-log-modal/detail.tsx`, `base/chat/chat/loading-anim/style.module.css`, `base/audio-gallery/AudioPlayer.tsx`, `base/premium-badge/index.css`, `base/voice-input/index.module.css`, `app/configuration/**` (var highlight, var picker, automatic), `app/overview/embedded/style.module.css`, `apps/list.tsx`, `integrations/plugin-category-page.tsx`, `datasets/create/**` (step two, uploaders, icons), `datasets/documents/**` (uploaders), `billing/*/style.module.css`, `custom/style.module.css`, `tools/marketplace/index.tsx`, `features/new-rag/**` (cards, chart), `features/skills/detail/builder-panel.tsx` |
 
 ### Typography (commit "use Geist Variable")
@@ -78,17 +79,18 @@ The generator never touches families that carry meaning: `util-colors-*` (node t
 ### Emails (commit "re-brand email templates")
 | File | Why |
 |---|---|
-| `api/templates/*.html`, `api/templates/without-brand/*.html` (61 files) | Tacit name, logo and colours. Buttons use mint `#2DB58F` with dark ink labels, links use `#007957`, slate neutrals become zinc. |
-| `web/public/logo/logo-email.png` (new, 240×66) | Email logo, served by the web image. Templates load it from `{{ config.CONSOLE_WEB_URL }}/logo/logo-email.png`, so **`CONSOLE_WEB_URL` must be the public console URL**. |
-| `api/libs/email_i18n.py` | Default `application_title` "Tacit"; the account-deletion and knowledge-base subjects say Tacit |
-| `api/tests/unit_tests/libs/test_email_i18n.py` | Expects the Tacit title and subjects |
+| `api/templates/_base_email.html` | Upstream 1.21 renders every email from this one layout. It carries the Tacit logo and colours: buttons use mint `#2DB58F` with dark ink labels, links use `#007957`, slate neutrals become zinc. |
+| `api/locales/email/*.json` (25 locales) | Email subjects and bodies. `web/scripts/tacit-rebrand-i18n.ts` replaces "Dify" and "Dify.AI" with "Tacit" in the values; `support@dify.ai` stays. |
+| `web/public/logo/logo-email.png` (new, 240×66) | Email logo, served by the web image. The layout loads it from `{{ config.get('CONSOLE_WEB_URL', '') }}/logo/logo-email.png`, so **`CONSOLE_WEB_URL` must be the public console URL**. |
+| `api/libs/email_i18n.py` | Default `application_title` "Tacit" |
+| `api/tests/unit_tests/libs/test_email_i18n.py` | Expects the Tacit title, subjects and logo URL |
 
 ### Tests and deployment
 | File | Why |
 |---|---|
 | `web/__tests__/tacit-theme-contrast.spec.ts` (new) | Computes WCAG AA contrast of the main pairs from the tokens in both themes |
 | 25 web specs | Expect the "– Tacit" title suffix, the Tacit logo name, and the hidden community links |
-| `docker/docker-compose.override.yaml` (new, force-added) | Points `api`, `api_websocket`, `worker`, `worker_beat`, `worker_knowledge_fs_upgrade` and `web` at the ECR images. Upstream's `.gitignore` ignores this file name, so it was added with `git add -f`. |
+| `docker/docker-compose.override.yaml` (new, force-added) | Points `api`, `api_websocket`, `worker`, `worker_beat`, `worker_external_agents`, `worker_knowledge_fs_upgrade` and `web` at the ECR images. Upstream's `.gitignore` ignores this file name, so it was added with `git add -f`. |
 | `docs/branding/screenshots/{before,after}/` | Verification screenshots |
 | `BRANDING.md` | This file |
 
@@ -139,7 +141,7 @@ git merge <new-tag>            # e.g. 1.21.0
 ```
 
 1. Resolve conflicts. They are usually the one-line hooks listed above. For generated files, take upstream's version and regenerate:
-   - `web/i18n/locales/**` and `web/i18n/resources.generated.d.ts`: take theirs, then step 2.
+   - `web/i18n/locales/**`, `api/locales/email/**` and `web/i18n/resources.generated.d.ts`: take theirs, then step 2.
    - `pnpm-lock.yaml`: take theirs, then `pnpm install`.
 2. Re-apply the generated parts (Node version from `package.json` `engines`, currently 24.22.3):
 

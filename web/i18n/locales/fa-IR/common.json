@@ -384,7 +384,7 @@
   "workspace.create.backToMyApps": "بازگشت به برنامه‌های من",
   "workspace.create.continue": "ایجاد فضای کاری و ادامه",
   "workspace.create.copyright": "© {{year}} LangGenius, Inc. تمامی حقوق محفوظ است.",
-  "workspace.create.description": "برنامه‌های خود را در Dify Studio بسازید. برای شروع، یک فضای کاری ایجاد کنید.",
+  "workspace.create.description": "برنامه‌های خود را در Tacit Studio بسازید. برای شروع، یک فضای کاری ایجاد کنید.",
   "workspace.create.name": "نام فضای کاری",
   "workspace.create.namePlaceholder": "مثلاً: فضای کاری من",
   "workspace.create.nameRequired": "نام فضای کاری را وارد کنید.",

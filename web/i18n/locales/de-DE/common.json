@@ -384,7 +384,7 @@
   "workspace.create.backToMyApps": "Zurück zu Meine Apps",
   "workspace.create.continue": "Arbeitsbereich erstellen und fortfahren",
   "workspace.create.copyright": "© {{year}} LangGenius, Inc. Alle Rechte vorbehalten.",
-  "workspace.create.description": "Erstelle deine Apps in Dify Studio. Erstelle einen Arbeitsbereich, um loszulegen.",
+  "workspace.create.description": "Erstelle deine Apps in Tacit Studio. Erstelle einen Arbeitsbereich, um loszulegen.",
   "workspace.create.name": "Name des Arbeitsbereichs",
   "workspace.create.namePlaceholder": "z. B. Mein Arbeitsbereich",
   "workspace.create.nameRequired": "Gib einen Namen für den Arbeitsbereich ein.",

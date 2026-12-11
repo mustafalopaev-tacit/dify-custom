@@ -384,7 +384,7 @@
   "workspace.create.backToMyApps": "내 앱으로 돌아가기",
   "workspace.create.continue": "워크스페이스를 만들고 계속",
   "workspace.create.copyright": "© {{year}} LangGenius, Inc. 모든 권리 보유.",
-  "workspace.create.description": "Dify Studio에서 앱을 만드세요. 시작하려면 워크스페이스를 만드세요.",
+  "workspace.create.description": "Tacit Studio에서 앱을 만드세요. 시작하려면 워크스페이스를 만드세요.",
   "workspace.create.name": "워크스페이스 이름",
   "workspace.create.namePlaceholder": "예: 내 워크스페이스",
   "workspace.create.nameRequired": "워크스페이스 이름을 입력하세요.",

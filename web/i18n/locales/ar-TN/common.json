@@ -384,7 +384,7 @@
   "workspace.create.backToMyApps": "العودة إلى تطبيقاتي",
   "workspace.create.continue": "إنشاء مساحة العمل والمتابعة",
   "workspace.create.copyright": "© {{year}} LangGenius, Inc. جميع الحقوق محفوظة.",
-  "workspace.create.description": "أنشئ تطبيقاتك في Dify Studio. أنشئ مساحة عمل للبدء.",
+  "workspace.create.description": "أنشئ تطبيقاتك في Tacit Studio. أنشئ مساحة عمل للبدء.",
   "workspace.create.name": "اسم مساحة العمل",
   "workspace.create.namePlaceholder": "مثال: مساحة عملي",
   "workspace.create.nameRequired": "أدخل اسمًا لمساحة العمل.",

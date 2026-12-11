@@ -57,7 +57,7 @@ it('filters the active source while sharing the search and avoiding Dify request
   expect(mocks.fetchAgents).toHaveBeenCalledTimes(requests)
   vi.useRealTimers()
 
-  await picker.getByRole('tab', { name: 'Dify', exact: true }).click()
+  await picker.getByRole('tab', { name: 'Tacit', exact: true }).click()
   await expect.element(manage).toHaveAttribute('href', '/agents')
   await expect
     .poll(() => mocks.fetchAgents.mock.calls.at(-1))
@@ -360,7 +360,7 @@ it('loads another server page before selecting an external agent outside the fir
 
 it('keeps the tag popup above Dify results and pages through tagged agents in All', async () => {
   const { picker } = await setup()
-  await picker.getByRole('tab', { name: 'Dify', exact: true }).click()
+  await picker.getByRole('tab', { name: 'Tacit', exact: true }).click()
   const candidate = picker.getByRole('button', { name: /Research Agent/ })
   await expect.element(candidate).toBeVisible()
   const tagFilter = picker.getByRole('button', { name: 'Tags', exact: true })

@@ -123,15 +123,15 @@
     "branded_support": "Bei Fragen wende dich bitte an den Support."
   },
   "account_deletion_success": {
-    "subject": "Dein Dify.AI-Konto wurde gelöscht",
+    "subject": "Dein Tacit.AI-Konto wurde gelöscht",
     "logo_alt": "Dify-Logo",
-    "confirmation": "Wir bestätigen, dass dein Dify.AI-Konto wie gewünscht gelöscht wurde. Du hast keinen Zugriff mehr darauf und kannst dich mit deinen bisherigen Zugangsdaten nicht mehr anmelden. Wenn du Dify.AI künftig wieder nutzen möchtest, musst du nach Ablauf von 30 Tagen ein neues Konto erstellen. Danke für deine Zeit bei Dify.AI. Wir bedauern, dass du gehst. Bei Fragen oder Bedenken zur Löschung hilft dir unser Support gerne weiter.",
-    "thanks": "Danke, dass du Teil der Dify.AI-Community warst.",
+    "confirmation": "Wir bestätigen, dass dein Tacit.AI-Konto wie gewünscht gelöscht wurde. Du hast keinen Zugriff mehr darauf und kannst dich mit deinen bisherigen Zugangsdaten nicht mehr anmelden. Wenn du Tacit künftig wieder nutzen möchtest, musst du nach Ablauf von 30 Tagen ein neues Konto erstellen. Danke für deine Zeit bei Tacit. Wir bedauern, dass du gehst. Bei Fragen oder Bedenken zur Löschung hilft dir unser Support gerne weiter.",
+    "thanks": "Danke, dass du Teil der Tacit.AI-Community warst.",
     "signoff": "Viele Grüße",
-    "team": "Das Dify.AI-Team"
+    "team": "Das Tacit.AI-Team"
   },
   "account_deletion_verification": {
-    "subject": "Löschung deines Dify.AI-Kontos bestätigen",
+    "subject": "Löschung deines Tacit.AI-Kontos bestätigen",
     "logo_alt": "Dify-Logo",
     "instructions": "Wir haben eine Anfrage zur Löschung deines Dify-Kontos erhalten. Verwende zum Schutz deines Kontos und zur Bestätigung den folgenden Bestätigungscode:",
     "steps_title": "So schließt du die Kontolöschung ab:",
@@ -159,7 +159,7 @@
     "expiration": "Verfügbar bis {expires_at}."
   },
   "document_clean_notify": {
-    "subject": "Dify: Automatische Deaktivierung von Dokumenten in Wissensdatenbanken",
+    "subject": "Tacit: Automatische Deaktivierung von Dokumenten in Wissensdatenbanken",
     "logo_alt": "Dify-Logo",
     "document_title": "Benachrichtigung zu deaktivierten Dokumenten",
     "heading": "Einige Dokumente in deiner Wissensdatenbank wurden deaktiviert",
@@ -167,7 +167,7 @@
     "reason": "Wir bitten um Entschuldigung für die Unannehmlichkeiten. Damit deine Wissensdatenbanken leistungsfähig bleiben, haben wir Dokumente deaktiviert, die in den letzten 30 Tagen weder aktualisiert noch geöffnet wurden:",
     "knowledge_detail": "Wissensdatenbank {{dataset_name}} – Anzahl der Dokumente: {{document_count}}",
     "reenable_hint": "Du kannst die Dokumente jederzeit wieder aktivieren.",
-    "button": "In Dify wieder aktivieren",
+    "button": "In Tacit wieder aktivieren",
     "signoff": "Viele Grüße",
     "team": "Das Dify-Team"
   },

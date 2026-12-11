@@ -8,8 +8,8 @@
     body {
       margin: 0;
       padding: 0;
-      background-color: #f2f4f7;
-      color: #354052;
+      background-color: #f4f4f5;
+      color: #3f3f46;
       font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif;
       font-size: 14px;
       line-height: 22px;
@@ -28,7 +28,7 @@
       padding: 36px 48px;
       background-color: #ffffff;
       border-radius: 16px;
-      border: 1px solid #eaecf0;
+      border: 1px solid #e4e4e7;
       box-shadow: 0 2px 6px -2px rgba(9, 9, 11, 0.06);
     }
 
@@ -44,7 +44,7 @@
 
     .title {
       margin: 0 0 16px;
-      color: #101828;
+      color: #18181b;
       font-size: 24px;
       font-weight: 600;
       line-height: 30px;
@@ -52,7 +52,7 @@
 
     .text {
       margin: 0 0 12px;
-      color: #354052;
+      color: #3f3f46;
       font-size: 14px;
       font-weight: 400;
       line-height: 22px;
@@ -64,7 +64,7 @@
 
     .section-title {
       margin: 20px 0 8px;
-      color: #101828;
+      color: #18181b;
       font-size: 14px;
       font-weight: 600;
       line-height: 20px;
@@ -75,12 +75,12 @@
       padding: 16px 24px;
       text-align: center;
       border-radius: 12px;
-      background-color: #f2f4f7;
+      background-color: #f4f4f5;
     }
 
     .code {
       display: inline-block;
-      color: #101828;
+      color: #18181b;
       font-size: 30px;
       font-weight: 700;
       line-height: 36px;
@@ -89,7 +89,7 @@
 
     .code-email {
       display: inline-block;
-      color: #101828;
+      color: #18181b;
       font-size: 20px;
       font-weight: 600;
       line-height: 28px;
@@ -106,8 +106,8 @@
       min-width: 200px;
       box-sizing: border-box;
       padding: 10px 24px;
-      background-color: #155AEF;
-      color: #ffffff !important;
+      background-color: #2DB58F;
+      color: #09090b !important;
       text-decoration: none;
       border-radius: 10px;
       font-size: 14px;
@@ -117,11 +117,11 @@
     }
 
     .button:hover {
-      background-color: #004AEB;
+      background-color: #26A582;
     }
 
     .link {
-      color: #155AEF;
+      color: #007957;
       text-decoration: none;
       font-weight: 500;
     }
@@ -132,7 +132,7 @@
 
     .fallback {
       margin: 12px 0 0;
-      color: #676f83;
+      color: #71717a;
       font-size: 12px;
       line-height: 18px;
       text-align: center;
@@ -149,7 +149,7 @@
     .list {
       margin: 0 0 16px;
       padding-{{ "right" if direction == "rtl" else "left" }}: 20px;
-      color: #354052;
+      color: #3f3f46;
       font-size: 14px;
       line-height: 22px;
     }
@@ -166,9 +166,9 @@
       margin: 16px 0 20px;
       padding: 16px 20px;
       border-radius: 12px;
-      background-color: #f2f4f7;
+      background-color: #f4f4f5;
       list-style-type: none;
-      color: #354052;
+      color: #3f3f46;
       font-size: 14px;
       font-weight: 500;
       line-height: 22px;
@@ -186,12 +186,12 @@
       margin: 16px 0 20px;
       padding: 14px 16px;
       border-radius: 12px;
-      background-color: #f2f4f7;
+      background-color: #f4f4f5;
     }
 
     .comment-text {
       margin: 0;
-      color: #101828;
+      color: #18181b;
       font-size: 14px;
       font-weight: 500;
       line-height: 22px;
@@ -225,7 +225,7 @@
 
     .tips {
       margin: 16px 0 0;
-      color: #676f83;
+      color: #71717a;
       font-size: 13px;
       font-weight: 400;
       line-height: 20px;
@@ -247,7 +247,7 @@
       max-width: 600px;
       margin: 16px auto 0;
       padding: 0 16px;
-      color: #676f83;
+      color: #71717a;
       text-align: center;
       font-size: 12px;
       line-height: 18px;
@@ -270,7 +270,7 @@
       {% block header %}
       {% if not branding_enabled %}
       <div class="header">
-        <img src="https://assets.dify.ai/images/logo.png" alt="{{ copy.logo_alt }}" />
+        <img src="{{ config.get('CONSOLE_WEB_URL', '') }}/logo/logo-email.png" alt="{{ copy.logo_alt }}" />
       </div>
       {% endif %}
       {% endblock %}

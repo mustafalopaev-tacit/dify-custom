@@ -384,7 +384,7 @@
   "workspace.create.backToMyApps": "Înapoi la Aplicațiile mele",
   "workspace.create.continue": "Creează spațiul de lucru și continuă",
   "workspace.create.copyright": "© {{year}} LangGenius, Inc. Toate drepturile rezervate.",
-  "workspace.create.description": "Creează aplicații în Dify Studio. Creează un spațiu de lucru pentru a începe.",
+  "workspace.create.description": "Creează aplicații în Tacit Studio. Creează un spațiu de lucru pentru a începe.",
   "workspace.create.name": "Numele spațiului de lucru",
   "workspace.create.namePlaceholder": "de ex. Spațiul meu de lucru",
   "workspace.create.nameRequired": "Introdu un nume pentru spațiul de lucru.",

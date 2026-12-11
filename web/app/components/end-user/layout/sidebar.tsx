@@ -40,7 +40,7 @@ export default function Sidebar() {
           href="/my-apps"
           className="flex h-8 shrink-0 items-center rounded-md focus-visible:outline-2 focus-visible:outline-offset-0 focus-visible:outline-state-accent-solid focus-visible:outline-solid"
         >
-          <DifyLogo alt="Dify" size="medium" className="md:h-[21.335px]" />
+          <DifyLogo alt="Tacit" size="medium" className="md:h-[21.335px]" />
         </Link>
       </div>
       <nav

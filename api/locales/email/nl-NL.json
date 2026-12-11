@@ -123,15 +123,15 @@
     "branded_support": "Heb je vragen? Neem contact op met support."
   },
   "account_deletion_success": {
-    "subject": "Je Dify.AI-account is verwijderd",
+    "subject": "Je Tacit.AI-account is verwijderd",
     "logo_alt": "Dify-logo",
-    "confirmation": "We bevestigen dat je Dify.AI-account op je verzoek is verwijderd. Je hebt geen toegang meer tot je account en kunt niet meer inloggen met je oude gegevens. Wil je de diensten van Dify.AI later weer gebruiken? Dan moet je 30 dagen wachten voordat je een nieuw account kunt maken. Bedankt voor de tijd die je bij Dify.AI hebt doorgebracht. We vinden het jammer dat je vertrekt. Heb je vragen of zorgen over de verwijdering? Neem dan contact op met ons supportteam.",
-    "thanks": "Bedankt dat je deel uitmaakte van de Dify.AI-community.",
+    "confirmation": "We bevestigen dat je Tacit.AI-account op je verzoek is verwijderd. Je hebt geen toegang meer tot je account en kunt niet meer inloggen met je oude gegevens. Wil je de diensten van Tacit later weer gebruiken? Dan moet je 30 dagen wachten voordat je een nieuw account kunt maken. Bedankt voor de tijd die je bij Tacit hebt doorgebracht. We vinden het jammer dat je vertrekt. Heb je vragen of zorgen over de verwijdering? Neem dan contact op met ons supportteam.",
+    "thanks": "Bedankt dat je deel uitmaakte van de Tacit.AI-community.",
     "signoff": "Met vriendelijke groet,",
-    "team": "Het Dify.AI-team"
+    "team": "Het Tacit.AI-team"
   },
   "account_deletion_verification": {
-    "subject": "Bevestig de verwijdering van je Dify.AI-account",
+    "subject": "Bevestig de verwijdering van je Tacit.AI-account",
     "logo_alt": "Dify-logo",
     "instructions": "We hebben een verzoek ontvangen om je Dify-account te verwijderen. Gebruik de onderstaande verificatiecode om je account te beveiligen en deze actie te bevestigen:",
     "steps_title": "Zo rond je het verwijderen van je account af:",
@@ -159,7 +159,7 @@
     "expiration": "Beschikbaar tot {expires_at}."
   },
   "document_clean_notify": {
-    "subject": "Dify: documenten in kennisbanken automatisch uitgeschakeld",
+    "subject": "Tacit: documenten in kennisbanken automatisch uitgeschakeld",
     "logo_alt": "Dify-logo",
     "document_title": "Melding over uitgeschakelde documenten",
     "heading": "Sommige documenten in je kennisbank zijn uitgeschakeld",
@@ -167,7 +167,7 @@
     "reason": "Onze excuses voor het ongemak. Om de prestaties op peil te houden, hebben we documenten in je kennisbanken uitgeschakeld die de afgelopen 30 dagen niet zijn bijgewerkt of geopend:",
     "knowledge_detail": "Kennisbank {{dataset_name}}. Aantal documenten: {{document_count}}",
     "reenable_hint": "Je kunt ze op elk moment weer inschakelen.",
-    "button": "Weer inschakelen in Dify",
+    "button": "Weer inschakelen in Tacit",
     "signoff": "Met vriendelijke groet,",
     "team": "Het Dify-team"
   },

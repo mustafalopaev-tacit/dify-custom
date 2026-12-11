@@ -384,7 +384,7 @@
   "workspace.create.backToMyApps": "Uygulamalarıma dön",
   "workspace.create.continue": "Çalışma alanı oluştur ve devam et",
   "workspace.create.copyright": "© {{year}} LangGenius, Inc. Tüm hakları saklıdır.",
-  "workspace.create.description": "Uygulamalarını Dify Studio’da oluştur. Başlamak için bir çalışma alanı oluştur.",
+  "workspace.create.description": "Uygulamalarını Tacit Studio’da oluştur. Başlamak için bir çalışma alanı oluştur.",
   "workspace.create.name": "Çalışma alanının adı",
   "workspace.create.namePlaceholder": "ör. Çalışma alanım",
   "workspace.create.nameRequired": "Bir çalışma alanı adı gir.",

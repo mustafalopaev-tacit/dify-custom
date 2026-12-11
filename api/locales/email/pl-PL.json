@@ -1,14 +1,14 @@
 {
   "email_code_login": {
     "subject": "Kod logowania do {application_title}",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "title": "Twój kod logowania do {application_title}",
     "description": "Skopiuj i wklej ten kod. Jest on ważny przez 5 minut.",
     "tips": "Jeśli próba logowania nie pochodzi od Ciebie, możesz zignorować tę wiadomość."
   },
   "invite_member": {
     "subject": "Dołącz do obszaru roboczego w {application_title}",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "greeting": "Dzień dobry, {to}!",
     "invitation": "{inviter_name} zaprasza Cię do naszego obszaru roboczego w {application_title}, na platformie do tworzenia aplikacji wykorzystujących duże modele językowe (LLM). W {application_title} możesz wraz z zespołem rozwijać pomysły, tworzyć i uruchamiać aplikacje AI.",
     "instructions": "Kliknij poniższy przycisk, aby się zalogować do {application_title} i dołączyć do obszaru roboczego.",
@@ -19,14 +19,14 @@
   },
   "reset_password": {
     "subject": "Ustaw hasło do {application_title}",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "title": "Ustaw hasło do swojego konta w {application_title}",
     "description": "Skopiuj i wklej ten kod. Jest on ważny przez 5 minut.",
     "tips": "Jeśli ta prośba nie pochodzi od Ciebie, możesz zignorować tę wiadomość."
   },
   "reset_password_when_account_not_exist": {
     "subject": "Resetowanie hasła do {application_title}",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "title": "Wygląda na to, że do zresetowania hasła użyto niezarejestrowanego adresu e-mail",
     "greeting": "Dzień dobry!",
     "description": "Otrzymaliśmy prośbę o zresetowanie hasła, ale ten adres e-mail nie jest powiązany z żadnym kontem.",
@@ -37,7 +37,7 @@
   },
   "reset_password_when_account_not_exist_no_register": {
     "subject": "Resetowanie hasła do {application_title}",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "title": "Wygląda na to, że do zresetowania hasła użyto niezarejestrowanego adresu e-mail",
     "greeting": "Dzień dobry!",
     "description": "Otrzymaliśmy prośbę o zresetowanie hasła, ale ten adres e-mail nie jest powiązany z żadnym kontem.",
@@ -46,7 +46,7 @@
   },
   "email_register": {
     "subject": "Rejestracja konta w {application_title}",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "title": "Kod rejestracji w {application_title}",
     "description": "Twój kod rejestracji w {application_title}",
     "branded_description": "Twój kod rejestracji",
@@ -56,7 +56,7 @@
   },
   "email_register_when_account_exist": {
     "subject": "Rejestracja konta w {application_title}",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "title": "Wygląda na to, że próbujesz zarejestrować istniejące konto",
     "greeting": "Dzień dobry, {account_name}!",
     "description": "Otrzymaliśmy prośbę o rejestrację, ale ten adres e-mail jest już powiązany z kontem. Zaloguj się pod poniższym linkiem:",
@@ -69,7 +69,7 @@
   },
   "change_email_old": {
     "subject": "Sprawdź obecny adres e-mail",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "title": "Potwierdź prośbę o zmianę adresu e-mail",
     "details": "Otrzymaliśmy prośbę o zmianę adresu e-mail powiązanego z Twoim kontem w {application_title}.\nAby potwierdzić tę czynność, użyj poniższego kodu.",
     "branded_details": "Otrzymaliśmy prośbę o zmianę adresu e-mail powiązanego z Twoim kontem.\nAby potwierdzić tę czynność, użyj poniższego kodu.",
@@ -78,7 +78,7 @@
   },
   "change_email_new": {
     "subject": "Potwierdź nowy adres e-mail",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "title": "Potwierdź nowy adres e-mail",
     "details": "Zmieniasz adres e-mail powiązany z Twoim kontem w {application_title}.\nAby potwierdzić tę czynność, użyj poniższego kodu.",
     "branded_details": "Zmieniasz adres e-mail powiązany z Twoim kontem.\nAby potwierdzić tę czynność, użyj poniższego kodu.",
@@ -87,7 +87,7 @@
   },
   "change_email_completed": {
     "subject": "Zmieniono adres e-mail używany do logowania",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "title": "Zmieniono adres e-mail używany do logowania",
     "description": "Możesz już zalogować się do {application_title} przy użyciu nowego adresu e-mail:",
     "support_prefix": "Jeśli ta zmiana nie pochodzi od Ciebie, napisz na adres ",
@@ -97,7 +97,7 @@
   "owner_transfer_confirm": {
     "subject": "Potwierdź prośbę o przekazanie praw właściciela obszaru roboczego",
     "title": "Potwierdź prośbę o przekazanie praw właściciela obszaru roboczego",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "request": "Otrzymaliśmy prośbę o przekazanie praw właściciela Twojego obszaru roboczego „{WorkspaceName}”.",
     "instructions": "Aby potwierdzić tę czynność, użyj poniższego kodu weryfikacyjnego.",
     "expiration": "Ten kod jest ważny przez 5 minut:",
@@ -108,7 +108,7 @@
   },
   "owner_transfer_old_notify": {
     "subject": "Prawa właściciela obszaru roboczego zostały przekazane",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "ownership": "Prawa właściciela obszaru roboczego „{WorkspaceName}” zostały pomyślnie przekazane użytkownikowi {NewOwnerEmail}.",
     "permissions": "Nie masz już uprawnień właściciela tego obszaru roboczego.",
     "support": "Jeśli ta zmiana nie pochodzi od Ciebie lub budzi Twoje wątpliwości, niezwłocznie napisz na adres support@dify.ai.",
@@ -116,24 +116,24 @@
   },
   "owner_transfer_new_notify": {
     "subject": "Masz prawa właściciela obszaru roboczego „{WorkspaceName}”",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "ownership": "Przyznano Ci prawa właściciela obszaru roboczego „{WorkspaceName}”.",
     "permissions": "Masz teraz pełne uprawnienia do zarządzania tym obszarem roboczym.",
     "support": "W razie pytań napisz na adres support@dify.ai.",
     "branded_support": "W razie pytań skontaktuj się z pomocą techniczną."
   },
   "account_deletion_success": {
-    "subject": "Twoje konto Dify.AI zostało usunięte",
-    "logo_alt": "Logo Dify",
-    "confirmation": "Potwierdzamy, że Twoje konto Dify.AI zostało usunięte na Twoją prośbę. Konto jest już niedostępne i nie można się zalogować przy użyciu dotychczasowych danych. Jeśli zechcesz ponownie skorzystać z usług Dify.AI, nowe konto będzie można założyć po 30 dniach. Dziękujemy za korzystanie z naszych usług. Przykro nam, że odchodzisz. W razie pytań lub wątpliwości dotyczących usunięcia konta skontaktuj się z naszą pomocą techniczną.",
-    "thanks": "Dziękujemy za udział w społeczności Dify.AI.",
+    "subject": "Twoje konto Tacit zostało usunięte",
+    "logo_alt": "Logo Tacit",
+    "confirmation": "Potwierdzamy, że Twoje konto Tacit zostało usunięte na Twoją prośbę. Konto jest już niedostępne i nie można się zalogować przy użyciu dotychczasowych danych. Jeśli zechcesz ponownie skorzystać z usług Tacit, nowe konto będzie można założyć po 30 dniach. Dziękujemy za korzystanie z naszych usług. Przykro nam, że odchodzisz. W razie pytań lub wątpliwości dotyczących usunięcia konta skontaktuj się z naszą pomocą techniczną.",
+    "thanks": "Dziękujemy za udział w społeczności Tacit.",
     "signoff": "Z pozdrowieniami,",
-    "team": "Zespół Dify.AI"
+    "team": "Zespół Tacit"
   },
   "account_deletion_verification": {
-    "subject": "Potwierdź usunięcie konta Dify.AI",
-    "logo_alt": "Logo Dify",
-    "instructions": "Otrzymaliśmy prośbę o usunięcie Twojego konta Dify. Aby zabezpieczyć Twoje konto i potwierdzić tę czynność, użyj poniższego kodu weryfikacyjnego:",
+    "subject": "Potwierdź usunięcie konta Tacit",
+    "logo_alt": "Logo Tacit",
+    "instructions": "Otrzymaliśmy prośbę o usunięcie Twojego konta Tacit. Aby zabezpieczyć Twoje konto i potwierdzić tę czynność, użyj poniższego kodu weryfikacyjnego:",
     "steps_title": "Aby usunąć konto:",
     "step_return": "Wróć na stronę usuwania konta w naszej witrynie.",
     "step_enter": "Wprowadź powyższy kod weryfikacyjny.",
@@ -145,35 +145,35 @@
   },
   "workflow_comment_mention": {
     "subject": "Wzmianka o Tobie w komentarzu do przepływu pracy",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "greeting": "Dzień dobry, {mentioned_name}!",
     "mention": "Użytkownik {commenter_name} wspomina o Tobie w aplikacji „{app_name}”.",
     "reply": "Aby odpowiedzieć na komentarz, [link]otwórz {application_title}[/link]."
   },
   "log_export_ready": {
     "subject": "Eksport dzienników jest gotowy",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "ready": "Plik CSV z dziennikami jest gotowy do pobrania.",
     "app_ready": "Plik CSV z dziennikami aplikacji „{app_name}” jest gotowy do pobrania.",
     "button": "Pobierz CSV",
     "expiration": "Dostępny do {expires_at}."
   },
   "document_clean_notify": {
-    "subject": "Dify: powiadomienie o automatycznym wyłączeniu dokumentów w bazie wiedzy",
-    "logo_alt": "Logo Dify",
+    "subject": "Tacit: powiadomienie o automatycznym wyłączeniu dokumentów w bazie wiedzy",
+    "logo_alt": "Logo Tacit",
     "document_title": "Powiadomienie o wyłączeniu dokumentów",
     "heading": "Część dokumentów w Twojej bazie wiedzy została wyłączona",
     "greeting": "Dzień dobry, {userName}!",
     "reason": "Przepraszamy za niedogodności. Aby zapewnić odpowiednią wydajność, wyłączyliśmy dokumenty, których w ciągu ostatnich 30 dni nie zaktualizowano ani nie otwarto w Twoich bazach wiedzy:",
     "knowledge_detail": "Baza wiedzy „{{dataset_name}}” — liczba dokumentów: {{document_count}}",
     "reenable_hint": "Możesz w każdej chwili ponownie włączyć te dokumenty.",
-    "button": "Włącz ponownie w Dify",
+    "button": "Włącz ponownie w Tacit",
     "signoff": "Z pozdrowieniami,",
-    "team": "Zespół Dify"
+    "team": "Zespół Tacit"
   },
   "queue_monitor_alert": {
     "subject": "Alert: przekroczono limit oczekujących zadań w kolejce zbiorów danych",
-    "logo_alt": "Logo Dify",
+    "logo_alt": "Logo Tacit",
     "title": "Alert monitorowania kolejki",
     "summary": "System wykrył nietypowy stan kolejki, który wymaga uwagi:",
     "alert_title": "Alert dotyczący zadań w kolejce",

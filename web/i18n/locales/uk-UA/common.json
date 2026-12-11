@@ -384,7 +384,7 @@
   "workspace.create.backToMyApps": "Повернутися до моїх застосунків",
   "workspace.create.continue": "Створити робочий простір і продовжити",
   "workspace.create.copyright": "© {{year}} LangGenius, Inc. Усі права захищено.",
-  "workspace.create.description": "Створюйте застосунки в Dify Studio. Для початку створіть робочий простір.",
+  "workspace.create.description": "Створюйте застосунки в Tacit Studio. Для початку створіть робочий простір.",
   "workspace.create.name": "Назва робочого простору",
   "workspace.create.namePlaceholder": "Наприклад: Мій робочий простір",
   "workspace.create.nameRequired": "Введіть назву робочого простору.",
