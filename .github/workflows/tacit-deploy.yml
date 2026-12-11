@@ -48,7 +48,9 @@ jobs:
           persist-credentials: false
       - uses: ./.github/actions/setup-web
       - working-directory: web
-        run: vp test run --project unit --silent=passed-only
+        # GitHub-hosted runners are slower than upstream's; the default 5 s test
+        # timeout fails a few heavy specs under load.
+        run: vp test run --project unit --silent=passed-only --testTimeout=20000
 
   check-api:
     name: Check api (ruff)
